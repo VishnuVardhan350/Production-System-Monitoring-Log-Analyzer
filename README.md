@@ -1,4 +1,4 @@
-# Production System Monitor & Log Analyzer
+# Production System Monitoring & Log Analyzer
 
 A comprehensive monitoring and troubleshooting toolkit that simulates real-world production support workflows. This project demonstrates proactive system monitoring, log analysis, issue detection, and automated reporting capabilities.
 
@@ -10,39 +10,6 @@ This project showcases the skills needed for Technical Analyst and Production Su
 - **Issue Detection**: Automatically flagging problems before they escalate
 - **Troubleshooting**: SQL-based analysis to investigate performance bottlenecks
 - **Reporting**: Daily health summaries for management visibility
-
-## 🏗️ Architecture
-```
-┌──────────────┐      ┌──────────────┐      ┌──────────────┐
-│ Log Generator│─────>│ Application  │<─────│ System       │
-│  (Python)    │      │ Logs         │      │ Monitor      │
-└──────────────┘      └──────────────┘      │  (Bash)      │
-                             │               └──────────────┘
-                             │                      │
-                             ▼                      ▼
-                      ┌──────────────────────────────┐
-                      │   Log Analyzer (Python)       │
-                      │ - Parse logs                  │
-                      │ - Detect issues               │
-                      │ - Store metrics               │
-                      └──────────────────────────────┘
-                                  │
-                                  ▼
-                      ┌──────────────────────────────┐
-                      │   PostgreSQL Database         │
-                      │ - log_entries                 │
-                      │ - system_metrics              │
-                      │ - issues                      │
-                      │ - health_reports              │
-                      └──────────────────────────────┘
-                                  │
-                                  ▼
-                      ┌──────────────────────────────┐
-                      │  Analysis & Reporting         │
-                      │ - SQL queries                 │
-                      │ - Health check script         │
-                      └──────────────────────────────┘
-```
 
 ## 📋 Features
 
